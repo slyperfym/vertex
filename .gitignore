@@ -1,0 +1,34 @@
+# dependencies and builds
+node_modules/
+dist/
+dist-mainnet/
+.vite/
+
+# secrets and local config: never commit these
+.env
+.env.local
+.env.*.local
+.env.mainnet
+.env.production
+.env.development
+.circle/
+recovery_file*
+
+# Foundry
+contracts/out/
+contracts/cache/
+broadcast/
+
+# tests and tooling output
+e2e/.artifacts/
+traces.jsonl
+console.jsonl
+*.log
+
+# editor and OS
+.DS_Store
+.idea/
+.vscode/
+lib/
+.compass/
+.agents/
